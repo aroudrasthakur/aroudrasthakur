@@ -128,6 +128,16 @@ I lead the team of 7 building it as Project Manager in the ACM Create Committee.
 - Live frontend: [silo-frontend.onrender.com](https://silo-frontend.onrender.com)
 - Live backend: [silo-siix.onrender.com](https://silo-siix.onrender.com)
 
+### Contract Analyzer Agent
+
+Contract Analyzer Agent reads a contract PDF, reviews it against a fixed 31-rule book (plus an optional company-policy file), and writes an evidence-grounded report. It is a review aid for spotting ambiguities, financial risks, and missing information, not a replacement for attorney review.
+
+The focus is making an LLM agent behave like a dependable pipeline. A LangGraph workflow runs one review agent with calculator, page-lookup, and exact-text tools, then checks citations and rule coverage in code, repairs repeated validation failures a bounded number of times, and pauses for a human decision when a material ambiguity remains. Runs checkpoint to SQLite so they can be resumed, and the same workflow is available from a CLI and a local web workspace that shows findings next to cited PDF evidence. The repo also includes an evaluation procedure that scores findings against a golden set of synthetic contracts.
+
+- Focus areas: agent orchestration, citation and coverage validation, human-in-the-loop review, LLM evaluation
+- Stack: Python 3.12, LangGraph, OpenAI, PyMuPDF, Pydantic, FastAPI, SQLite, React, TypeScript, Vite
+- Repo: [contract-analyzer-agent](https://github.com/aroudrasthakur/contract-analyzer-agent)
+
 ### Cicada AML
 
 An ML risk-analysis application for investigator-facing analysis of suspicious wallets, transaction flows, and laundering patterns. It is built around a heuristics-first workflow, then layers in ML scoring, clustering, and explanation tooling so the output is useful to an analyst instead of just a raw risk score.
