@@ -117,16 +117,6 @@ mindmap
 
 ### Silo
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://silo-frontend.onrender.com"><b>Live site &rarr; silo-frontend.onrender.com</b></a>
-    </td>
-  </tr>
-</table>
-</div>
-
 <p align="center">
   <a href="https://silo-frontend.onrender.com">
     <img src="assets/previews/silo.jpg" alt="Silo live preview" width="720" />
@@ -145,19 +135,6 @@ I lead the team of 7 building it as Project Manager in the ACM Create Committee.
 - Live backend: [silo-siix.onrender.com](https://silo-siix.onrender.com)
 
 ### HackUTA 2026 Platform
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://hackuta.com"><b>Live site &rarr; hackuta.com</b></a>
-    </td>
-    <td align="center">
-      <a href="https://register.hackuta.com"><b>Live site &rarr; register.hackuta.com</b></a>
-    </td>
-  </tr>
-</table>
-</div>
 
 <table>
   <tr>
@@ -182,16 +159,6 @@ Applicants get email-verified sign-in and application drafts that autosave. Orga
 - Repos: [marketing site](https://github.com/aroudrasthakur/hackuta-2026-repository), [register](https://github.com/aroudrasthakur/hackuta-2026-register), [participant portal](https://github.com/aroudrasthakur/hackuta-2026-profile), [admin](https://github.com/aroudrasthakur/hackuta-2026-admin)
 
 ### Personal Website
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://aroudrathakur.vercel.app/"><b>Live site &rarr; aroudrathakur.vercel.app</b></a>
-    </td>
-  </tr>
-</table>
-</div>
 
 <p align="center">
   <a href="https://aroudrathakur.vercel.app/">
