@@ -1,0 +1,6 @@
+[
+  { "slug": "silo", "url": "https://silo-frontend.onrender.com", "settleMs": 8000 },
+  { "slug": "hackuta", "url": "https://hackuta.com", "settleMs": 4000 },
+  { "slug": "hackuta-register", "url": "https://register.hackuta.com", "settleMs": 3000 },
+  { "slug": "personal-website", "url": "https://aroudrathakur.vercel.app", "settleMs": 5000 }
+]
