@@ -117,6 +117,12 @@ mindmap
 
 ### Silo
 
+<p align="center">
+  <a href="https://silo-frontend.onrender.com">
+    <img src="assets/previews/silo.jpg" alt="Silo live preview" width="720" />
+  </a>
+</p>
+
 Silo is a prompt drift and evaluation platform for teams shipping LLM-powered features. It compares accepted baseline prompts against new candidate versions, runs staged evaluations over stored test cases, surfaces pass/fail outcomes, and provides the diagnostics needed to understand why a prompt regressed or improved.
 
 I lead the team of 7 building it as Project Manager in the ACM Create Committee. The work centers on evaluation infrastructure, prompt versioning, drift detection, CI integration, and operator-facing observability for per-case history and optimization telemetry. The platform includes a published CLI and automation hooks for CI workflows.
@@ -130,6 +136,19 @@ I lead the team of 7 building it as Project Manager in the ACM Create Committee.
 
 ### HackUTA 2026 Platform
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://hackuta.com"><img src="assets/previews/hackuta.jpg" alt="HackUTA 2026 marketing site preview" width="100%" /></a>
+      <br /><sub>hackuta.com</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://register.hackuta.com"><img src="assets/previews/hackuta-register.jpg" alt="HackUTA 2026 registration app preview" width="100%" /></a>
+      <br /><sub>register.hackuta.com</sub>
+    </td>
+  </tr>
+</table>
+
 The full participant and organizer platform for HackUTA 2026, a 24-hour hackathon at UT Arlington. As Director of Technology, I led a team of 5 engineers building four deployed apps that share a single Convex backend: the public marketing site, an applicant registration app, a participant portal for accepted hackers, and an organizer admin app.
 
 Applicants get email-verified sign-in and application drafts that autosave. Organizers get application review, decision emails, check-in scanning, meal tracking, and a shop. Security and quality were part of the design: shared Zod validation between client and backend, CSP and rate limiting, role-based access control, audit logs, and Vitest and Playwright testing with coverage thresholds enforced in CI.
@@ -140,6 +159,12 @@ Applicants get email-verified sign-in and application drafts that autosave. Orga
 - Repos: [marketing site](https://github.com/aroudrasthakur/hackuta-2026-repository), [register](https://github.com/aroudrasthakur/hackuta-2026-register), [participant portal](https://github.com/aroudrasthakur/hackuta-2026-profile), [admin](https://github.com/aroudrasthakur/hackuta-2026-admin)
 
 ### Personal Website
+
+<p align="center">
+  <a href="https://aroudrathakur.vercel.app/">
+    <img src="assets/previews/personal-website.jpg" alt="Personal website live preview" width="720" />
+  </a>
+</p>
 
 My personal website is where I bring together engineering, design, and storytelling. It is more than a static portfolio: I use it to experiment with interactive UI, motion, visual hierarchy, and how technical work should be presented to people who may not know the implementation details.
 

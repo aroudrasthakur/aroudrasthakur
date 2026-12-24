@@ -1,0 +1,42 @@
+name: Update website previews
+
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/capture_previews.mjs
+      - scripts/previews.json
+      - .github/workflows/previews.yml
+
+permissions:
+  contents: write
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Capture previews
+        run: node scripts/capture_previews.mjs
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/previews
+          git diff --cached --quiet && exit 0
+          git commit -m "Update website previews"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push
