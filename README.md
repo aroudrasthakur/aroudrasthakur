@@ -128,6 +128,32 @@ I lead the team of 7 building it as Project Manager in the ACM Create Committee.
 - Live frontend: [silo-frontend.onrender.com](https://silo-frontend.onrender.com)
 - Live backend: [silo-siix.onrender.com](https://silo-siix.onrender.com)
 
+### HackUTA 2026 Platform
+
+The full participant and organizer platform for HackUTA 2026, a 24-hour hackathon at UT Arlington. As Director of Technology, I led a team of 5 engineers building four deployed apps that share a single Convex backend: the public marketing site, an applicant registration app, a participant portal for accepted hackers, and an organizer admin app.
+
+Applicants get email-verified sign-in and application drafts that autosave. Organizers get application review, decision emails, check-in scanning, meal tracking, and a shop. Security and quality were part of the design: shared Zod validation between client and backend, CSP and rate limiting, role-based access control, audit logs, and Vitest and Playwright testing with coverage thresholds enforced in CI.
+
+- Focus areas: full-stack product engineering, auth and RBAC, security hardening, testing and CI, team leadership
+- Stack: React, TypeScript, Vite, Tailwind CSS, Convex, Zod, Vitest, Playwright, Vercel
+- Live: [hackuta.com](https://hackuta.com), [register.hackuta.com](https://register.hackuta.com)
+- Repos: [marketing site](https://github.com/aroudrasthakur/hackuta-2026-repository), [register](https://github.com/aroudrasthakur/hackuta-2026-register), [participant portal](https://github.com/aroudrasthakur/hackuta-2026-profile), [admin](https://github.com/aroudrasthakur/hackuta-2026-admin)
+
+### Personal Website
+
+My personal website is where I bring together engineering, design, and storytelling. It is more than a static portfolio: I use it to experiment with interactive UI, motion, visual hierarchy, and how technical work should be presented to people who may not know the implementation details.
+
+It is built with Astro, React, GSAP, Three.js, and Tailwind, and reflects what I care about in frontend work: responsive layout, intentional motion, modular components, and a stronger visual identity than a default template.
+
+- Focus areas: frontend architecture, motion design, interaction design, technical storytelling
+- Stack: Astro, React, Tailwind, GSAP, Three.js
+- Repo: [personal_website](https://github.com/aroudrasthakur/personal_website)
+- Live: [aroudrathakur.vercel.app](https://aroudrathakur.vercel.app/)
+
+<img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="100%" height="2px" alt="divider" />
+
+## Other Featured Projects
+
 ### Contract Analyzer Agent
 
 Contract Analyzer Agent reads a contract PDF, reviews it against a fixed 31-rule book (plus an optional company-policy file), and writes an evidence-grounded report. It is a review aid for spotting ambiguities, financial risks, and missing information, not a replacement for attorney review.
@@ -168,17 +194,6 @@ The interesting part is the operational systems thinking. It is not just calling
 - Stack: TypeScript, Next.js, OpenAI, Supabase, Socket.IO, AWS Cognito
 - Repo: [nixo-slackbot](https://github.com/aroudrasthakur/nixo-slackbot)
 
-### Personal Website
-
-My personal website is where I bring together engineering, design, and storytelling. It is more than a static portfolio: I use it to experiment with interactive UI, motion, visual hierarchy, and how technical work should be presented to people who may not know the implementation details.
-
-It is built with Astro, React, GSAP, Three.js, and Tailwind, and reflects what I care about in frontend work: responsive layout, intentional motion, modular components, and a stronger visual identity than a default template.
-
-- Focus areas: frontend architecture, motion design, interaction design, technical storytelling
-- Stack: Astro, React, Tailwind, GSAP, Three.js
-- Repo: [personal_website](https://github.com/aroudrasthakur/personal_website)
-- Live: [aroudrathakur.vercel.app](https://aroudrathakur.vercel.app/)
-
 <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="100%" height="2px" alt="divider" />
 
 ## Repo Map
@@ -188,7 +203,7 @@ Some other public repos on this profile:
 - Product and web app work: [TicketFinder](https://github.com/aroudrasthakur/TicketFinder), [LangPal-Prototype](https://github.com/aroudrasthakur/LangPal-Prototype), [fishing-spots](https://github.com/aroudrasthakur/fishing-spots), [lostandfound](https://github.com/aroudrasthakur/lostandfound), [guitar-guide](https://github.com/aroudrasthakur/guitar-guide), [intelligent-bistro](https://github.com/aroudrasthakur/intelligent-bistro), [project_vanilla](https://github.com/aroudrasthakur/project_vanilla)
 - AI and agents: [agentis](https://github.com/aroudrasthakur/agentis), [automated-gmail-parser](https://github.com/aroudrasthakur/automated-gmail-parser)
 - Data, backend, and experimentation: [PiSense](https://github.com/aroudrasthakur/PiSense), [Similarity-Measures](https://github.com/aroudrasthakur/Similarity-Measures), [AEDAT_video_tool](https://github.com/aroudrasthakur/AEDAT_video_tool), [satellite-collision-predictor](https://github.com/aroudrasthakur/satellite-collision-predictor), [lerobot-lab1](https://github.com/aroudrasthakur/lerobot-lab1)
-- HackUTA 2026: [hackuta-2026-register](https://github.com/aroudrasthakur/hackuta-2026-register), [hackuta-2026-admin](https://github.com/aroudrasthakur/hackuta-2026-admin), [hackuta-2026-profile](https://github.com/aroudrasthakur/hackuta-2026-profile), [hackuta-2026-repository](https://github.com/aroudrasthakur/hackuta-2026-repository), [hackuta-2026-wallet-service](https://github.com/aroudrasthakur/hackuta-2026-wallet-service), [hackuta2026-arcade-site](https://github.com/aroudrasthakur/hackuta2026-arcade-site)
+- More HackUTA 2026: [hackuta-2026-wallet-service](https://github.com/aroudrasthakur/hackuta-2026-wallet-service), [hackuta2026-arcade-site](https://github.com/aroudrasthakur/hackuta2026-arcade-site)
 - Coursework and systems work: [Projects](https://github.com/aroudrasthakur/Projects), [StoreManagementAndWebInterface](https://github.com/aroudrasthakur/StoreManagementAndWebInterface), [Physics-Extra-Credit](https://github.com/aroudrasthakur/Physics-Extra-Credit), [TableTennis_spin_predictor](https://github.com/aroudrasthakur/TableTennis_spin_predictor), [SpartaHackX](https://github.com/aroudrasthakur/SpartaHackX), [JetLag](https://github.com/aroudrasthakur/JetLag)
 - Profile repo: [aroudrasthakur](https://github.com/aroudrasthakur/aroudrasthakur)
 - Public forks and explorations: [graphify](https://github.com/aroudrasthakur/graphify), [claw-code](https://github.com/aroudrasthakur/claw-code), [Cloud_Migration](https://github.com/aroudrasthakur/Cloud_Migration), [Runway-Assignment](https://github.com/aroudrasthakur/Runway-Assignment)
